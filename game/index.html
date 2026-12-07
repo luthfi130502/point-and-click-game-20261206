@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pip &amp; the Midnight Loaf — a point and click bakery adventure</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #17101f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #stage {
+    position: relative;
+    width: min(1280px, 100vw);
+    aspect-ratio: 16 / 9;
+    max-height: 100vh;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+  }
+  canvas {
+    display: block;
+    width: 100%; height: 100%;
+    cursor: default;
+    border-radius: 4px;
+  }
+  #fallback {
+    position: absolute; inset: 0;
+    display: none;
+    align-items: center; justify-content: center;
+    color: #f3e2c2; text-align: center; padding: 40px;
+    background: #241a2e;
+  }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="fallback"><p>This game needs JavaScript and a canvas to play.<br>Pip the mouse baker is waiting for you.</p></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
